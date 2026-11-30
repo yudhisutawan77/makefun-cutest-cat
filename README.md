@@ -1,7 +1,7 @@
 # Cutest Cat Picture Showdown
 
 A cute orange tabby kitten peeking out of a cardboard box, drawn entirely
-in code with Python and Pillow — big sparkling eyes, blush cheeks,
+in code with the Python standard library — big sparkling eyes, blush cheeks,
 whiskers, little paws on the box rim and a curly tail.
 
 ![make.fun badge](https://make.fun/badge/u-mfnakmal-cutest-cat-picture-showdown-f9f5e429.svg)
