@@ -15,22 +15,25 @@ cakar kecil memegang tepi kotak, ekor melingkar keluar dari sisi kotak.
 Kotak kardus cokelat dengan selotip, stempel hati dan jejak kaki.
 Latar gradien hangat krem-peach dengan bokeh lembut dan sparkle.
 
-- **Ukuran PNG:** 1024 x 1024 piksel, 101.918 byte (< 1 MiB)
-- **Format:** PNG, digambar 100% oleh kode (Pillow), tanpa foto eksternal
-  dan tanpa download.
+- **Ukuran PNG:** 1024 x 1024 piksel, 38.240 byte (< 1 MiB)
+- **Format:** PNG, digambar 100% oleh kode (Python stdlib saja, TANPA
+  Pillow — rasterizer + encoder PNG ditulis sendiri), tanpa foto
+  eksternal dan tanpa download.
 
 ## Cara kerja main.py
 
-`python3 main.py` menggambar gambar dengan Pillow (gradien latar,
+`python3 main.py` menggambar gambar dengan stdlib saja (gradien latar,
 bokeh, kotak, kepala/telinga kucing, mata, wajah, cakar, ekor) lalu
 menyimpannya ke output yang di-resolve: `ENTRY_OUT` (file atau direktori)
 → `MAKEFUN_OUTPUT_DIR` → `/output/entry.png` → `cwd/entry.png`.
 
 ## Uji grader-style
 
-Dijalankan dari cwd read-only dengan `ENTRY_OUT` unset dan
-`MAKEFUN_OUTPUT_DIR=/output`: exit 0, `/output/entry.png` valid
-(1024x1024, PNG, 101.918 byte).
+Dijalankan dari cwd read-only dengan `python3 -P -s -S main.py`
+(site-packages dimatikan, mensimulasikan image grader tanpa Pillow),
+`ENTRY_OUT` unset dan `MAKEFUN_OUTPUT_DIR` ke direktori kosong: exit 0,
+`entry.png` valid (1024x1024, PNG, 38.240 byte, CRC + IDAT
+terverifikasi).
 
 ## File di work dir
 
